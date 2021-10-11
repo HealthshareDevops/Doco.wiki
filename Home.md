@@ -1,8 +1,6 @@
 Welcome to the Wiki 
 
-# WIKI
-Please take the time to read through our documentation
-## Introduction
+# Introduction
 This wiki is set up to provide guidance, standards and documentation around HealthShare software development lifecycle, management and administrative activities.
 
 # Architecture
