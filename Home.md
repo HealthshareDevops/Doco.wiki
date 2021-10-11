@@ -8,5 +8,5 @@ This wiki is set up to provide guidance, standards and documentation around Heal
 ## Architecture
 The architecture section contains the architecture patterns and building blocks that can be reused to enable rapid prototyping and development of capability aligned, event driven health services.
   
-## #Workflow Model
+## Workflow Model
 Repository branching and workflows will be based on the popular [Git flow branching model](https://guides.github.com/introduction/flow/)
